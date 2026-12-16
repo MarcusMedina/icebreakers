@@ -4,7 +4,7 @@
    Höj VERSION vid varje ändring av filerna nedan så att gamla cachar rensas.
    Kontrollera listan med: node tools/check-locales.js */
 const PREFIX = 'icebreakers-';
-const VERSION = PREFIX + 'v3';
+const VERSION = PREFIX + 'v4';
 const SHELL = [
   './',
   'index.html',

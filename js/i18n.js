@@ -32,13 +32,6 @@ const store = {
   set(v) { try { localStorage.setItem(KEY, v); } catch (e) { /* privat läge */ } }
 };
 const known = code => (code && locales[code] ? code : null);
-const fromBrowser = () => {
-  for (const l of (navigator.languages || [navigator.language || ''])) {
-    const base = String(l).toLowerCase().split('-')[0];
-    if (locales[base]) return base;
-  }
-  return null;
-};
 
 function applyStatic(root = document) {
   root.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = IB.t(el.dataset.i18n); });
@@ -67,6 +60,6 @@ IB.setLang = (code, opts = {}) => {
 IB.initLang = fromHash => {
   const h = known(fromHash), s = known(store.get());
   if (h || s) IB.langExplicit = true;
-  IB.setLang(h || s || fromBrowser() || FALLBACK);
+  IB.setLang(h || s || FALLBACK);
 };
 })();

@@ -3,7 +3,7 @@
 A conversation starter for people who find it hard to begin. Draw a card, then share something that fits the picture and the question.
 Installable PWA, works offline, no tracking and no external requests (fonts are bundled).
 
-Languages: Swedish and English. The app picks the language from the link, then a saved choice, then the browser, then English.
+Languages: Swedish and English. English is the default. The app picks the language from the link, then a saved choice, then falls back to English.
 
 ## Deploy on GitHub Pages
 

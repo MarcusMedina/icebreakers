@@ -1,0 +1,20 @@
+{
+  "name": "Icebreakers",
+  "description": "Conversation starter for shy people: draw a card and share something that fits the picture.",
+  "tagline": "A conversation starter: draw a card and share",
+  "languages": [
+    "en",
+    "sv"
+  ],
+  "category": "LifestyleApplication",
+  "emoji": "🧊",
+  "bg": "#E7EBF4",
+  "fg": "#1A2140",
+  "keywords": [
+    "icebreaker",
+    "conversation starter",
+    "card game",
+    "isbrytare"
+  ],
+  "url": "https://marcusmedina.github.io/icebreakers/"
+}
